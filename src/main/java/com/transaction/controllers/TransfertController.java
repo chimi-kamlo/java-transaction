@@ -23,7 +23,7 @@ public class TransfertController {
         try {
             this.transfertService.transfer(sendId,receivId,montant);
         } catch (Exception e) {
-            return "le transfert a echoué" + e.getMessage();
+            return "le transfert a echoué: " + e.getMessage();
         }
 return " transfert reussie !!";
     }
